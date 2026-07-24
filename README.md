@@ -13,8 +13,9 @@ To increase the efficiency of a solar panel by automatically tracking the sun's 
 - LDR Sensors
 - 10kΩ Resistors
 - Breadboard
-- Jumper Wires
+- connecting Wires
 - Solar Panel
+- Battery/power supply
 
 ## Technologies Used
 - Embedded C
